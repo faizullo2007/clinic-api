@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главная — Клиника «Шифо»</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="app-header"></header>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div>
+          <h1>Забота о здоровье — без очередей</h1>
+          <p>Выберите врача, удобную дату и время — и запишитесь на приём онлайн. История посещений и все записи всегда под рукой в личном кабинете.</p>
+          <div class="hero-actions">
+            <a class="btn" href="cabinet.html#book">Записаться на приём</a>
+            <a class="btn btn-outline" href="doctors.html">Наши врачи</a>
+          </div>
+        </div>
+        <div class="hero-info">
+          <div><span class="muted">Врачей</span><strong id="stat-doctors">—</strong></div>
+          <div><span class="muted">Направлений</span><strong id="stat-specs">—</strong></div>
+          <div><span class="muted">Часы работы</span><strong>Пн–Сб 8:00–18:00</strong></div>
+          <div><span class="muted">Телефон</span><strong>+992 (37) 221-00-00</strong></div>
+        </div>
+      </div>
+    </section>
+    <div class="container">
+      <section class="section">
+        <div class="section-head"><h2>Направления</h2><a href="doctors.html">Все врачи →</a></div>
+        <div class="spec-list" id="specialties"></div>
+      </section>
+      <section class="section grid-2">
+        <div>
+          <div class="section-head"><h2>Доска объявлений</h2></div>
+          <div id="announcements"></div>
+        </div>
+        <div>
+          <div class="section-head"><h2>Ближайшие события</h2><a href="events.html">Все →</a></div>
+          <div id="events" class="grid"></div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section-head"><h2>Акции</h2><a href="promotions.html">Все акции →</a></div>
+        <div id="promotions" class="grid"></div>
+      </section>
+    </div>
+  </main>
+  <footer id="app-footer"></footer>
+  <script type="module" src="js/pages/home.js"></script>
+</body>
+</html>

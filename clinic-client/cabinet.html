@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет — Клиника «Шифо»</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="app-header"></header>
+  <main class="container section">
+    <h1>Личный кабинет</h1>
+    <div class="grid-sidebar">
+      <aside class="card profile">
+        <div class="card-body" id="profile"></div>
+      </aside>
+      <div>
+        <section class="card" id="book">
+          <div class="card-body">
+            <h2>Запись на приём</h2>
+            <form id="book-form" class="form">
+              <div class="form-row">
+                <label>Специальность <select id="book-specialty"><option value="">Все</option></select></label>
+                <label>Врач <select name="doctor" id="book-doctor" required></select></label>
+              </div>
+              <label>Дата <input type="date" name="date" id="book-date" required></label>
+              <div>
+                <div class="muted small" style="margin-bottom:6px">Свободное время</div>
+                <div class="slots" id="book-slots"><span class="muted small">Выберите врача и дату</span></div>
+              </div>
+              <label>Причина посещения
+                <textarea name="reason" required placeholder="Опишите, что беспокоит"></textarea>
+              </label>
+              <button class="btn" id="book-submit" disabled>Записаться</button>
+            </form>
+          </div>
+        </section>
+        <section class="section">
+          <div class="tabs">
+            <button class="tab active" data-period="upcoming">Предстоящие</button>
+            <button class="tab" data-period="past">История посещений</button>
+          </div>
+          <div class="card" id="appointments"></div>
+          <div id="pagination" class="pagination"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer id="app-footer"></footer>
+  <script type="module" src="js/pages/cabinet.js"></script>
+</body>
+</html>

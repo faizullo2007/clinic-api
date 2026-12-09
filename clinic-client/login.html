@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход — Клиника «Шифо»</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="app-header"></header>
+  <main class="container">
+    <div class="card auth-box">
+      <div class="card-body">
+        <h1>Вход</h1>
+        <form id="form" class="form">
+          <label>Логин <input name="username" required autocomplete="username"></label>
+          <label>Пароль <input name="password" type="password" required autocomplete="current-password"></label>
+          <button class="btn btn-block">Войти</button>
+        </form>
+        <p class="muted small">Нет аккаунта? <a href="register.html">Зарегистрируйтесь</a></p>
+      </div>
+    </div>
+  </main>
+  <footer id="app-footer"></footer>
+  <script type="module" src="js/pages/login.js"></script>
+</body>
+</html>

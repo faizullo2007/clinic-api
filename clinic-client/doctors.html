@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Врачи — Клиника «Шифо»</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="app-header"></header>
+  <main class="container section">
+    <h1>Врачи клиники</h1>
+    <div class="toolbar">
+      <input type="search" id="search" placeholder="Поиск по ФИО…">
+      <select id="specialty"><option value="">Все специальности</option></select>
+      <select id="ordering">
+        <option value="full_name">По алфавиту</option>
+        <option value="-experience_years">По стажу</option>
+        <option value="-rating">По рейтингу</option>
+      </select>
+    </div>
+    <div id="list" class="grid"></div>
+    <div id="pagination" class="pagination"></div>
+  </main>
+  <footer id="app-footer"></footer>
+  <script type="module" src="js/pages/doctors.js"></script>
+</body>
+</html>

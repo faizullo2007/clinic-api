@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация — Клиника «Шифо»</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="app-header"></header>
+  <main class="container">
+    <div class="card auth-box wide">
+      <div class="card-body">
+        <h1>Регистрация пациента</h1>
+        <form id="form" class="form">
+          <div class="form-row">
+            <label>Имя <input name="first_name" required></label>
+            <label>Фамилия <input name="last_name" required></label>
+          </div>
+          <div class="form-row">
+            <label>Логин <input name="username" required autocomplete="username"></label>
+            <label>Email <input name="email" type="email" required></label>
+          </div>
+          <div class="form-row">
+            <label>Телефон <input name="phone" placeholder="+992 ..."></label>
+            <label>Дата рождения <input name="birth_date" type="date"></label>
+          </div>
+          <div class="form-row">
+            <label>Пароль <input name="password" type="password" required autocomplete="new-password"></label>
+            <label>Повторите пароль <input name="password2" type="password" required autocomplete="new-password"></label>
+          </div>
+          <button class="btn btn-block">Зарегистрироваться</button>
+        </form>
+        <p class="muted small">Уже есть аккаунт? <a href="login.html">Войти</a></p>
+      </div>
+    </div>
+  </main>
+  <footer id="app-footer"></footer>
+  <script type="module" src="js/pages/register.js"></script>
+</body>
+</html>
